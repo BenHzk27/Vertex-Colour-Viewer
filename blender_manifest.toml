@@ -1,0 +1,15 @@
+schema_version = "1.0.0"
+
+id = "vertex_color_viewer"
+version = "1.0.0"
+name = "Vertex Color Viewer"
+tagline = "Inspect vertex colour channels with a non-destructive viewer"
+maintainer = "BenH"
+type = "add-on"
+
+tags = ["Material", "Paint"]
+
+blender_version_min = "4.2.0"
+
+# Add-ons that use Blender's Python API must be GPL-compatible.
+license = ["SPDX:GPL-3.0-or-later"]
